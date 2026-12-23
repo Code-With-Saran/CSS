@@ -1,0 +1,27 @@
+h4{
+    color: chocolate;
+}
+/*
+slectors in css
+  - tag selector
+  - id selector
+  - class selector/ tag+class
+  - universal
+  -grouping selector*/
+
+  /*id selector*/
+  #first{
+    color: rgb(242, 107, 28);
+  }
+  /*class selector*/
+  .second{
+    color: rgb(78, 5, 83);
+  }
+  /*universal selector*/
+  *{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  /*grouping selector*/
+  p,h6{
+    color: aqua;
+  }
