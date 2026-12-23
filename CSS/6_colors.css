@@ -1,0 +1,9 @@
+#first{
+    color: #bd1fbd;
+}
+#first{
+    color: rgb(red, green, blue); 
+}
+#first{
+    color: rgba(red, green, blue, alpha);
+}
